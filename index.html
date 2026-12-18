@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore Beautiful Moments</p>
+    </header>
+
+    <nav class="filters">
+        <button class="active" onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('animals')">Animals</button>
+        <button onclick="filterImages('cars')">Cars</button>
+    </nav>
+    <div class="gallery-tools">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search images..."
+        oninput="searchImages()"
+    >
+
+    <p>Total Images: <span id="imageCount">6</span></p>
+
+</div> 
+
+    <div class="gallery">
+
+        <div class="image">
+            <img src="https://picsum.photos/id/10/600/400"
+            data-category="nature" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image">
+            <img src="https://picsum.photos/id/237/600/400"
+            data-category="animals" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image">
+            <img src="https://picsum.photos/id/1071/600/400"
+            data-category="cars" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image">
+            <img src="https://picsum.photos/id/15/600/400"
+            data-category="nature" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image">
+            <img src="https://picsum.photos/id/169/600/400"
+            data-category="animals" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image">
+            <img src="https://picsum.photos/id/111/600/400"
+            data-category="cars" onclick="openLightbox(this)">
+        </div>
+
+        </div> class="image">
+            <img src="https://picsum.photos/id/20/600/400"
+            data-category="nature" onclick="openLightbox(this)">
+
+    </div>
+
+    <div id="lightbox" class="lightbox">
+
+        <span class="close" onclick="closeLightbox()">×</span>
+
+        <button onclick="changeImage(-1)">❮</button>
+
+        <img id="largeImage">
+
+        <button onclick="changeImage(1)">❯</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
